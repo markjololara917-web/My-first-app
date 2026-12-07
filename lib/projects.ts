@@ -1,9 +1,25 @@
-export type Project = { slug: string; name: string; description: string };
+export type Project = {
+  slug: string;
+  name: string;
+  description: string;
+};
 
 export const projects: Project[] = [
-  { slug: "my-first-website", name: "My First Website", description: "A personal website built using Next.js." },
-  { slug: "classready", name: "ClassReady", description: "A classroom readiness monitoring system." },
-  { slug: "geoquest", name: "GeoQuest", description: "A mobile game project built with Flutter." },
+  {
+    slug: "fateroll",
+    name: "FateRoll",
+    description: "A Flutter app where users can roll dice and try different mini-games.",
+  },
+  {
+    slug: "soundeffect",
+    name: "SoundEffect",
+    description: "A sound collection app for browsing and saving sound effects.",
+  },
+  {
+    slug: "my-first-website",
+    name: "My First Website",
+    description: "A personal website made with Next.js while learning web development.",
+  },
 ];
 
 export function getProject(slug: string) {
